@@ -1,0 +1,2 @@
+// Standalone single-module extension build.
+rootProject.name = 'open-meteo'
